@@ -1,0 +1,11 @@
+{
+  "id": "axolotl-regeneration-membres",
+  "title": "L’axolotl régénère ses membres",
+  "text": "L’axolotl peut régénérer des membres au cours de sa vie adulte. C’est l’une de ses capacités les plus étonnantes.",
+  "duration": 24,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "0x5A3E85",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4895312/"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "crevette-pistolier-cavitation",
+  "title": "La crevette-pistolier crée une onde de choc",
+  "text": "La crevette-pistolier referme sa pince si vite qu’elle crée une bulle de cavitation. L’effondrement de cette bulle produit un choc et un bruit très fort.",
+  "duration": 24,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "0x264653",
+  "source": "https://www.nature.com/articles/s41598-017-14312-0"
+}

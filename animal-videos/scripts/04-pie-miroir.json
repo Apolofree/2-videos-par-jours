@@ -1,0 +1,11 @@
+{
+  "id": "pie-test-miroir",
+  "title": "La pie et le test du miroir",
+  "text": "Des expériences ont montré que certaines pies réagissent à leur reflet comme à un autre individu. Cela suggère une forme de reconnaissance de soi.",
+  "duration": 24,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "0x4A2C2A",
+  "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060202"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "poisson-archer-jet-eau",
+  "title": "Le poisson archer projette de l’eau",
+  "text": "Le poisson archer projette un jet d’eau pour faire tomber ses proies, comme des insectes, dans l’eau.",
+  "duration": 24,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "0x1B4332",
+  "source": "https://www.science.org/content/article/inner-blowpipe-explains-how-archerfish-spit-water-such-deadly-force"
+}

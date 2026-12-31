@@ -1,0 +1,11 @@
+{
+  "id": "rat-taupe-nu-oxygene",
+  "title": "Le rat-taupe nu supporte peu d’oxygène",
+  "text": "Le rat-taupe nu peut survivre à de faibles niveaux d’oxygène. Il réduit son activité métabolique pour économiser son énergie.",
+  "duration": 24,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "0x4A4E69",
+  "source": "https://www.science.org/content/article/naked-mole-rats-can-survive-18-minutes-without-oxygen-here-s-how-they-do-it"
+}

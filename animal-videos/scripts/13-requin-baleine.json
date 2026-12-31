@@ -1,0 +1,11 @@
+{
+  "id": "requin-baleine-filtre-plancton",
+  "title": "Le requin-baleine se nourrit en filtrant l’eau",
+  "text": "Le requin-baleine est un filtreur. Il se nourrit surtout de plancton en filtrant l’eau, malgré sa taille immense.",
+  "duration": 24,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "0x0F4C5C",
+  "source": "https://www.nationalgeographic.com/animals/fish/facts/whale-shark"
+}
